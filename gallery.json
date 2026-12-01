@@ -1,5 +1,40 @@
 {"digital_art":
         [
+          {"link":"https://files.catbox.moe/9k5hgy.png","thumbnail":"https://files.catbox.moe/9k5hgy.png",
+            "artist":"CoMo","month":"11","day":"30","year":"2026",
+            "title":"Saikano",
+            "caption":"",
+            "description":"",
+            "tags":["saikano","subwaytale","fanart"]},
+
+          {"link":"https://files.catbox.moe/8quie2.png","thumbnail":"https://files.catbox.moe/8quie2.png",
+            "artist":"CoMo","month":"11","day":"30","year":"2026",
+            "title":"Juniper 2",
+            "caption":"",
+            "description":"",
+            "tags":["juniper","subwaytale","fanart"]},
+
+          {"link":"https://files.catbox.moe/npgf0b.png","thumbnail":"https://files.catbox.moe/npgf0b.png",
+            "artist":"CoMo","month":"11","day":"30","year":"2026",
+            "title":"Shaymin Dance",
+            "caption":"It's the end of the world as we know it!",
+            "description":"",
+            "tags":["shaymin","pokemon","fanart"]},
+
+          {"link":"https://files.catbox.moe/51h8yl.png","thumbnail":"https://files.catbox.moe/51h8yl.png",
+            "artist":"CoMo","month":"11","day":"30","year":"2026",
+            "title":"Tymmi's Scared",
+            "caption":"",
+            "description":"",
+            "tags":["tymmi","sribbles"]},
+
+          {"link":"https://files.catbox.moe/6mnpyx.png","thumbnail":"https://files.catbox.moe/6mnpyx.png",
+            "artist":"CoMo","month":"11","day":"29","year":"2026",
+            "title":"*Paws At You*",
+            "caption":"",
+            "description":"",
+            "tags":["rush","njt_lr","transit","sribbles"]},
+
           {"link":"https://files.catbox.moe/vd72dx.png","thumbnail":"https://files.catbox.moe/vd72dx.png",
             "artist":"CoMo","month":"11","day":"28","year":"2026",
             "title":"301",
@@ -131,7 +166,7 @@
             "title":"Sam's Scars",
             "caption":"",
             "description":"",
-            "tags":["sam","animal_hospital","fanart"]},
+            "tags":["sam_aha","animal_hospital","fanart"]},
 
           {"link":"https://files.catbox.moe/i0u4es.png","thumbnail":"https://files.catbox.moe/i0u4es.png",
             "artist":"CoMo","month":"11","day":"21","year":"2026",
@@ -1671,7 +1706,7 @@
             "title":"Sam",
             "caption":"Sam almost got eaten by a Mimic.",
             "description":"",
-            "tags":["sam","animal_hospital","fanart"]},
+            "tags":["sam_aha","animal_hospital","fanart"]},
 
           {"link":"https://postimg.cc/BLdxkQVb","thumbnail":"https://i.postimg.cc/VvNDSJ9q/lizbeth.png",
             "artist":"CoMo","month":"07","day":"30","year":"2026",
@@ -3036,7 +3071,7 @@
             "title":"Kit",
             "caption":"Bodega!",
             "description":"",
-            "tags":["kit","fanart","gameoverse"]},
+            "tags":["kit_bodega","fanart","gameoverse"]},
                 
           {"link":"https://postimg.cc/DmmnrLBb","thumbnail":"https://i.postimg.cc/mZykGS9V/sharyo-funny.gif",
             "artist":"CoJu","month":"05","day":"18","year":"2026",
@@ -3057,7 +3092,7 @@
             "title":"Kit",
             "caption":"Bodega.",
             "description":"",
-            "tags":["kit","fanart","gameoverse"]},
+            "tags":["kit_bodega","fanart","gameoverse"]},
 
           {"link":"https://postimg.cc/Q9MCLqBX","thumbnail":"https://i.postimg.cc/C1GqqPSf/axel-poker.png",
             "artist":"CoJu","month":"05","day":"16","year":"2026",
@@ -3106,7 +3141,7 @@
             "title":"Kit",
             "caption":"Kit.",
             "description":"",
-            "tags":["kit","fanart","gameoverse"]},
+            "tags":["kit_bodega","fanart","gameoverse"]},
                 
           {"link":"https://postimg.cc/bG7MszDz","thumbnail":"https://i.postimg.cc/76hythqT/esther-silly-moth-123-2026.png",
             "artist":"silly-moth-123","month":"05","day":"10","year":"2026",
@@ -13093,6 +13128,13 @@
         ],
 "references":
         [
+          {"link":"https://file.garden/asFbOygNfVDyPOy0/samwolfy.png","thumbnail":"https://file.garden/asFbOygNfVDyPOy0/samwolfy.png",
+            "artist":"CoMo","month":"11","day":"30","year":"2026",
+            "title":"Sam's Reference",
+            "caption":"",
+            "description":"",
+            "tags":["sam","sribbles"]},
+            
           {"link":"https://files.catbox.moe/rj87h6.png","thumbnail":"https://files.catbox.moe/rj87h6.png",
             "artist":"CoJu","month":"11","day":"28","year":"2026",
             "title":"Violette's Refernece",

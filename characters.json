@@ -2155,6 +2155,15 @@
             },
 
             {"info":{
+                "alias":"Orion","name":"Orion","month":"08","day":"04","year":"2007","pronouns":"He/They/It","gender":"Nonbinary","orientation":"Asexual Aromantic","species":"Pokemon (Toxtricity)","occupation":"College Student","residence":"VG","height":"5'11"
+                },
+            "icon":"https://files.catbox.moe/c63z4f.png","fullbody":"https://files.catbox.moe/enb0xa.png","link":"",
+            "description":"<p>An extremely anxious Toxtricity who just started college and already wants to leave.</p>",
+            "created":"2026/09/27",
+            "groups":[]
+            },
+
+            {"info":{
                 "alias":"Liyana","name":"Liyana Grace Park","month":"09","day":"08","year":"","pronouns":"She/It","gender":"Female","species":"Cryptid","occupation":"The Beast","residence":"Friendship City, CT","height":"5'10"
                 },
             "icon":"https://files.catbox.moe/9hivcx.png","fullbody":"https://files.catbox.moe/y96r4g.png","link":"",

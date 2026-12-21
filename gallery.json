@@ -1,5 +1,26 @@
 {"digital_art":
         [
+          {"link":"https://files.catbox.moe/1rq6pf.png","thumbnail":"https://files.catbox.moe/1rq6pf.png",
+            "artist":"CoJu","month":"12","day":"20","year":"2026",
+            "title":"Rain",
+            "caption":"",
+            "description":"",
+            "tags":["rain","cojuverse"]},
+
+          {"link":"https://files.catbox.moe/7wpss8.png","thumbnail":"https://files.catbox.moe/7wpss8.png",
+            "artist":"CoMo","month":"12","day":"20","year":"2026",
+            "title":"Drawing",
+            "caption":"",
+            "description":"",
+            "tags":["sage","sribbles"]},
+
+          {"link":"https://files.catbox.moe/4xgicm.png","thumbnail":"https://files.catbox.moe/4xgicm.png",
+            "artist":"CoMo","month":"12","day":"19","year":"2026",
+            "title":"Bath Robe",
+            "caption":"",
+            "description":"",
+            "tags":["miki","sribbles"]},
+
           {"link":"https://files.catbox.moe/gfs0ol.png","thumbnail":"https://files.catbox.moe/gfs0ol.png",
             "artist":"CoJu","month":"12","day":"18","year":"2026",
             "title":"Backseat Baking",

@@ -449,7 +449,7 @@
             {"info":{
                 "alias":"Rina","name":"Katerina Sinclair","month":"01","day":"09","year":"","pronouns":"She/Her","gender":"Female","species":"Cat","residence":"13 Badger St, Friendship City, CT"
                 },
-            "icon":"/images/ico_rina_01.png","fullbody":"https://files.catbox.moe/1dtmwu.png","link":"",
+            "icon":"https://file.garden/asFbOygNfVDyPOy0/icons_fbs/ico_rina_01.png","fullbody":"https://files.catbox.moe/1dtmwu.png","link":"",
             "description":"Rina is a white cat. She runs the Sharia Lair, where she tries to harness the power of the demigods of the Solar System.",
             "created":"2016",
             "groups":["joesbees"]

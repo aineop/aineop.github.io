@@ -1,5 +1,19 @@
 {"digital_art":
         [
+          {"link":"https://file.garden/asFbOygNfVDyPOy0/joeypresent-3.png","thumbnail":"https://file.garden/asFbOygNfVDyPOy0/joeypresent-3.png",
+            "artist":"CoMo","month":"12","day":"25","year":"2026",
+            "title":"Joey's Present",
+            "caption":"",
+            "description":"",
+            "tags":["joey","sribbles"]},
+
+          {"link":"https://file.garden/asFbOygNfVDyPOy0/rain_head_turn.gif","thumbnail":"https://file.garden/asFbOygNfVDyPOy0/rain_head_turn.gif",
+            "artist":"CoJu","month":"12","day":"25","year":"2026",
+            "title":"Rain Head Turning",
+            "caption":"",
+            "description":"",
+            "tags":["rain","cojuverse","gif"]},
+
           {"link":"https://file.garden/asFbOygNfVDyPOy0/cocohmm.png","thumbnail":"https://file.garden/asFbOygNfVDyPOy0/cocohmm.png",
             "artist":"CoMo","month":"12","day":"25","year":"2026",
             "title":"Hmm",
@@ -40,7 +54,7 @@
             "title":"3D Rain",
             "caption":"",
             "description":"",
-            "tags":["rain","cojuverse"]},
+            "tags":["rain","cojuverse","gif"]},
 
           {"link":"https://files.catbox.moe/jx6fbo.png","thumbnail":"https://files.catbox.moe/jx6fbo.png",
             "artist":"silly-moth-123","month":"12","day":"24","year":"2026",
@@ -2591,7 +2605,7 @@
             "tags":["joey","sribbles","artfight","gif"]},
 
           {"link":"https://artfight.net/attack/15860531.dining","thumbnail":"https://images.artfight.net/attack/vH1utis0urOF2wiSC6maPS3ubL7Ll0t0JaJLyRTosJG4kCN3MiXxXUcPB6Qf.png?t=1783780055",
-            "artist":"Amethyst-Marshmallow","month":"07","day":"11","year":"2026",
+            "artist":"Marshmallow-Gem","month":"07","day":"11","year":"2026",
             "title":"Dining :)",
             "caption":"from Artfight",
             "description":"",

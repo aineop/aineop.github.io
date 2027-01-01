@@ -1,5 +1,33 @@
 {"digital_art":
         [
+          {"link":"https://file.garden/asFbOygNfVDyPOy0/am2027.png","thumbnail":"https://file.garden/asFbOygNfVDyPOy0/am2027.png",
+            "artist":"CoMo","month":"01","day":"01","year":"2027",
+            "title":"New Years",
+            "caption":"",
+            "description":"",
+            "tags":["ball","lit","pinewood","oakwood"]},
+
+          {"link":"https://files.catbox.moe/mnd7ne.png","thumbnail":"https://files.catbox.moe/mnd7ne.png",
+            "artist":"CoJu","month":"01","day":"01","year":"2027",
+            "title":"Reba 2027",
+            "caption":"",
+            "description":"",
+            "tags":["reba","cojuverse"]},
+
+          {"link":"https://files.catbox.moe/04cb4t.png","thumbnail":"https://files.catbox.moe/04cb4t.png",
+            "artist":"CoJu","month":"12","day":"31","year":"2026",
+            "title":"I'm Gonna Crush You",
+            "caption":"",
+            "description":"",
+            "tags":["eclipse","rocky","sribbles"]},
+
+          {"link":"https://file.garden/asFbOygNfVDyPOy0/balldepart.png","thumbnail":"https://file.garden/asFbOygNfVDyPOy0/balldepart.png",
+            "artist":"CoMo","month":"12","day":"31","year":"2026",
+            "title":"Departure",
+            "caption":"",
+            "description":"",
+            "tags":["ball","sribbles"]},
+
           {"link":"https://files.catbox.moe/cxuma0.png","thumbnail":"https://files.catbox.moe/cxuma0.png",
             "artist":"CoJu","month":"12","day":"30","year":"2026",
             "title":"Candy For Breakfast",
@@ -13639,6 +13667,20 @@
         ],
 "references":
         [
+          {"link":"https://files.catbox.moe/qfk8t7.png","thumbnail":"https://files.catbox.moe/qfk8t7.png",
+            "artist":"CoJu","month":"12","day":"31","year":"2026",
+            "title":"Eclipse's Reference",
+            "caption":"",
+            "description":"",
+            "tags":["eclipse","sribbles"]},
+
+          {"link":"https://files.catbox.moe/x6dizy.png","thumbnail":"https://files.catbox.moe/x6dizy.png",
+            "artist":"CoJu","month":"12","day":"31","year":"2026",
+            "title":"Juno's Reference",
+            "caption":"",
+            "description":"",
+            "tags":["juno","cojuverse"]},
+
           {"link":"https://files.catbox.moe/clwm1p.png","thumbnail":"https://files.catbox.moe/clwm1p.png",
             "artist":"CoJu","month":"12","day":"26","year":"2026",
             "title":"Rain's Refernece",
@@ -13662,10 +13704,10 @@
             
           {"link":"https://files.catbox.moe/rj87h6.png","thumbnail":"https://files.catbox.moe/rj87h6.png",
             "artist":"CoJu","month":"11","day":"28","year":"2026",
-            "title":"Violette's Refernece",
-            "caption":"Violette was first concieved on September 15.",
+            "title":"Juno's Refernece",
+            "caption":"Juno was first concieved on September 15.",
             "description":"",
-            "tags":["violette","cojuverse"]},
+            "tags":["juno","cojuverse"]},
 
           {"link":"https://files.catbox.moe/2mj3vd.png","thumbnail":"https://files.catbox.moe/2mj3vd.png",
             "artist":"CoMo","month":"11","day":"20","year":"2026",

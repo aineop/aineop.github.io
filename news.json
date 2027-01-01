@@ -1,6 +1,10 @@
 {"news":
     [
         {
+        "date": "January 1, 2027",
+        "content": "<p>Happy new years! With the conclusion of 2026, let's do a recap of all of the drawings that have been added to the <a href='/gallery.html#year~2026'>gallery last year!</a> You see, after CoMo noticed in mid January that he and CoJu had reached an average of one drawing per day, he had this crazy idea of having 365 drawings by the end of the year. We ended up surpassing that goal, with 767 new drawings in total. That's over two drawings a day on average! CoMo made 519 (actually, he made 638, but let's not talk about that), CoJu made 164, and other artists (via ArtFight and gifts) made 84! Since these huge numbers are never going to be topped, and that we would rather not treat art as numbers, we are going to chill this year. By the way, I haven't showered since last year. Happy new year.</p>"
+        },
+        {
         "date": "December 16, 2026",
         "content": "<p>Hello everyone! Suddenly I had tons of motivation to do some real serious work, so over the past week I've been improving various components of this website, offline! I've rescripted some things and most notably I re-did the script for the navigation bar. Nowun, Ball, and Lit's pages now have custom banners like how Tem's page does! I updated the nekoweb site with these improvements on December 21st.</p>"
         },
